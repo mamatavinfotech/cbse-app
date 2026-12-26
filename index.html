@@ -534,7 +534,7 @@ function lock(){if(!D.pin){draw();return}$("mn").innerHTML="";$("ovc").innerHTML
  const go=()=>{if(hash($("pin").value)===D.pin){$("ov").hidden=true;draw()}else toast("पासवर्ड गलत है")};$("pgo").onclick=go;$("pin").onkeydown=e=>{if(e.key==="Enter")go()}}
 if(TMODE)teacherPage();else{tsStart();lkAutoStart(lkMk);lock()}
 /* footer */
-(function(){const put=()=>{const f=document.getElementById('hft');if(f&&!f.dataset.ok){f.dataset.ok=1;f.style.textAlign='center';f.innerHTML='<div style="font-weight:800">ममत्व इन्फोटेक</div>Built by <b>Ashok Kumar Sharma</b><br>📞 9828084060'}};put();setTimeout(put,800)})();
+(function(){const put=()=>{const f=document.getElementById('hft');if(f&&!f.dataset.ok){f.dataset.ok=1;f.style.textAlign='center';f.innerHTML='<div style="font-weight:800;font-size:20px;color:#8e24aa">Mamatva Infotech</div><div>Founder &amp; Proprietor: <b>Piyush Sharma</b> · 📞 9256523311 · ✉ mamatavinfotech@gmail.com</div><div style="margin-top:8px;color:#8a94a6">© 2026 Mamatva Infotech · All rights reserved</div>'}};put();setTimeout(put,800)})();
 
 }
 </script></body></html>
